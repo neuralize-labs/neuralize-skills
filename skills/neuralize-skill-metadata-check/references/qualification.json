@@ -1,0 +1,64 @@
+{
+  "origin": "Neuralize-authored synthetic qualification cases derived from the public specification",
+  "specification": "https://agentskills.io/specification",
+  "upstream_revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "upstream_repository": "anthropics/skills",
+  "cases": [
+    {
+      "name": "minimal",
+      "expected_valid": true
+    },
+    {
+      "name": "explicit optional fields",
+      "expected_valid": true
+    },
+    {
+      "name": "UTF-8",
+      "expected_valid": true
+    },
+    {
+      "name": "invalid name punctuation",
+      "expected_valid": false
+    },
+    {
+      "name": "missing name",
+      "expected_valid": false
+    },
+    {
+      "name": "blank name",
+      "expected_valid": false
+    },
+    {
+      "name": "blank description",
+      "expected_valid": false
+    },
+    {
+      "name": "folder mismatch",
+      "expected_valid": false
+    },
+    {
+      "name": "duplicate metadata key",
+      "expected_valid": false
+    },
+    {
+      "name": "non-delimiter closing line",
+      "expected_valid": false
+    },
+    {
+      "name": "compatibility blank",
+      "expected_valid": false
+    },
+    {
+      "name": "typed metadata",
+      "expected_valid": false
+    },
+    {
+      "name": "non-string allowed tools",
+      "expected_valid": false
+    },
+    {
+      "name": "unsupported top-level key",
+      "expected_valid": false
+    }
+  ]
+}

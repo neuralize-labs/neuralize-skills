@@ -1,0 +1,5 @@
+Neuralize private qualification edition. This is a derivative of the validation utility in Anthropic’s skill-creator skill. No claim of Anthropic endorsement.
+Source: https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/scripts/quick_validate.py
+Upstream source SHA-256: 67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365
+Changes: bounded frontmatter reads and explicit schema checks. The full upstream creator is outside this edition.
+The original Apache-2.0 licence is included without alteration.
